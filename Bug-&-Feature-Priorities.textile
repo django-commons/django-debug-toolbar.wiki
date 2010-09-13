@@ -4,7 +4,7 @@ I plan on catching up on bugs and feature requests leading up to DjangoCon and t
 
 h3. Debug Toolbar Priorities:
 
-* Profiling panel +1
+* Profiling panel (See: "http://github.com/binarydud/django-debug-toolbar/tree/profile":http://github.com/binarydud/django-debug-toolbar/tree/profile)
 * Caching panel 
 * Add multi-db support.
 * Convert README to Sphinx docs
