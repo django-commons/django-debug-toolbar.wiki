@@ -4,10 +4,10 @@ I plan on catching up on bugs and feature requests leading up to DjangoCon and t
 
 h3. Debug Toolbar Priorities:
 
+* Profiling panel +1
 * Add multi-db support.
 * Convert README to Sphinx docs
 * Testing infrastructure
-* Profiling panel
 
 h3. Interested in sprinting at DjangoCon
 
