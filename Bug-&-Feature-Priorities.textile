@@ -9,6 +9,7 @@ h3. Debug Toolbar Priorities:
 * Add multi-db support.
 * Convert README to Sphinx docs
 * Testing infrastructure
+* Performance impact: in particular making the SQL traces smaller / delayed load to avoid 20MB HTML pages
 
 h3. Interested in sprinting at DjangoCon
 
