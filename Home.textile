@@ -1,12 +1,18 @@
-Rough ideas for future releases...
+Tentative roadmap... the further away a release is the more tentative it is.  This is just a rough plan.
 
-h2. 0.8
+h2. 0.8.x
 
-* Clean up templates and standardize titles, headers, etc. in preparation for new languages.
-* Add i18n
+* Fix bugs
+* Add more languages
+* Add some new features
+** Unique queries on SQL panel
+** Possibly caching and profiling panels
+** Clean up SQL panel UI as it's gotten a bit messy
 
 h2. 0.9
 
-* Design refresh
-** Considering stuffing all debug data in a JSON format and dynamically creating toolbar via Javascript client side (similar to Firebug Lite).
-*** This could also easily enable theming... no hard-coded HTML or CSS classes, just drop in a new JS file.
+* Tests
+* Proper Sphinx documentation
+* Split panel classes into 2 separate classes and experiment with optionally logging debug data only vs displaying in-request debug data.
+** Data collection class for gather data
+** Data display class for the panel
