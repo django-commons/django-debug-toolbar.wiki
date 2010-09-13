@@ -15,3 +15,26 @@ In a more generic setup (without pinax) it would be written as
 <pre>DEBUG_TOOLBAR_CONFIG = {
     'MEDIA_URL': MEDIA_URL + 'debug_toolbar/',
 }</pre>
+
+For Django 1.2.1 (Contact: Viraj Kanwade):
+
+INTERNAL_IPS = [
+    "127.0.0.1",
+]
+
+DEBUG_TOOLBAR_CONFIG = {
+    "INTERCEPT_REDIRECTS": False,
+    'MEDIA_URL': '/__debug__/m/',
+}
+
+MIDDLEWARE_CLASSES = (
+    "debug_toolbar.middleware.DebugToolbarMiddleware",
+)
+
+TEMPLATE_DIRS = (
+    os.path.join(PROJECT_ROOT, "apps", "debug_toolbar", "templates"),
+)
+
+INSTALLED_APPS = (
+    'debug_toolbar',
+)
