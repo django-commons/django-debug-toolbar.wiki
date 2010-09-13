@@ -17,8 +17,8 @@ In a more generic setup (without pinax) it would be written as
 }</pre>
 
 For Django 1.2.1 (Contact: "Viraj Kanwade":http://github.com/virajkanwade/):
-<pre>
-INTERNAL_IPS = [
+
+<pre>INTERNAL_IPS = [
     "127.0.0.1",
 ]
 
@@ -37,5 +37,4 @@ TEMPLATE_DIRS = (
 
 INSTALLED_APPS = (
     'debug_toolbar',
-)
-</pre>
+)</pre>
