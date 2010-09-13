@@ -13,3 +13,4 @@ h3. Interested in sprinting at DjangoCon
 
 * Rob Hudson (@robhudson)
 * Chris Adams (@acdha) - possibly as part of a larger testing/debugging effort
+* Noah Seger (@nosa_manuel)
