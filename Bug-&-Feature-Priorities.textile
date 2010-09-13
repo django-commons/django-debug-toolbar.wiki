@@ -7,7 +7,7 @@ h3. Debug Toolbar Priorities:
 * Add multi-db support.
 * Convert README to Sphinx docs
 * Testing infrastructure
-* A delicious buttered muffin
+* Profiling panel
 
 h3. Interested in sprinting at DjangoCon
 
