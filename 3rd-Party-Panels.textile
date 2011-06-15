@@ -20,3 +20,9 @@ h3. MongoDB Debug Panel
 URL: "https://github.com/hmarr/django-debug-toolbar-mongo":https://github.com/hmarr/django-debug-toolbar-mongo
 Path: @debug_toolbar_mongo.panel.MongoDebugPanel@
 Description: An extension panel for Rob Hudson's Django Debug Toolbar that adds MongoDB debugging information. 
+
+h3. HTML Tidy/Validator Debug Panel
+
+URL: "https://github.com/joymax/django-dtpanel-htmltidy":https://github.com/joymax/django-dtpanel-htmltidy
+Path: @debug_toolbar_htmltidy.panels.HTMLTidyDebugPanel@
+Description: HTML Tidy or HTML Validator is custom panel for Django Debug Panel which validate your HTML and display warning and errors as panel
