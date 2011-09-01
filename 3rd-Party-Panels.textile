@@ -11,7 +11,7 @@ Description: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sit a
 h3. Memcache Debug Panel
 
 URL: "https://github.com/ross/memcache-debug-panel":https://github.com/ross/memcache-debug-panel
-Path: @memcache_debug.panels.memcache or memcache_debug.panels.pylibmc@
+Path: @memcache_debug.panels.memcache@ or @memcache_debug.panels.pylibmc@
 Description: The Memcache Debug Toolbar is an add-on for Django Debug Toolbar for tracking memcached usage. It currently supports both the pylibmc and memcache libraries. 
 Note: beta/initial quality at this point, it works well for me, but ymmv.
 
