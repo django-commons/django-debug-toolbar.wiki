@@ -29,6 +29,6 @@ Description: HTML Tidy or HTML Validator is custom panel for Django Debug Panel 
 
 h3. User Debug Panel
 
-URL: "http://code.playfire.com/django-debug-toolbar-user-panel/":http://code.playfire.com/django-debug-toolbar-user-panel/
+URL: "https://github.com/playfire/django-debug-toolbar-user-panel":https://github.com/playfire/django-debug-toolbar-user-panel
 Path: @debug_toolbar_user_panel.panels.UserPanel@
 Description: Easily switch between logged in users, see properties of current user.
