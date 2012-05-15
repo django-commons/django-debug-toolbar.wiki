@@ -2,11 +2,6 @@ The way the debug toolbar loads in panels is similar to Django's middleware and 
 
 If you could follow the template of listing:
 
-h3. Name of panel
-
-URL: "http://example.com":http://example.com
-Path: @dotted.python.path.to.PanelClass@
-Description: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sit amet mollis quam. Pellentesque dolor metus, sagittis non facilisis vel, malesuada consectetur diam. In vehicula metus nec nibh laoreet id semper quam pharetra.
 
 h3. Memcache Debug Panel
 
