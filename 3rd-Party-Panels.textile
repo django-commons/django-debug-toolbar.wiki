@@ -27,3 +27,9 @@ h3. User Debug Panel
 URL: "https://github.com/playfire/django-debug-toolbar-user-panel":https://github.com/playfire/django-debug-toolbar-user-panel
 Path: @debug_toolbar_user_panel.panels.UserPanel@
 Description: Easily switch between logged in users, see properties of current user.
+
+h3. Neo4j Debug Panel
+
+URL: "https://github.com/robinedwards/django-debug-toolbar-neo4j-panel":https://github.com/robinedwards/django-debug-toolbar-neo4j-panel
+Path: @neo4j_panel.Neo4jPanel@
+Description: Trace neo4j rest API calls in your django application, this also works for neo4django and neo4jrestclient, support for py2neo is on its way
