@@ -33,3 +33,9 @@ h3. Neo4j Debug Panel
 URL: "https://github.com/robinedwards/django-debug-toolbar-neo4j-panel":https://github.com/robinedwards/django-debug-toolbar-neo4j-panel
 Path: @neo4j_panel.Neo4jPanel@
 Description: Trace neo4j rest API calls in your django application, this also works for neo4django and neo4jrestclient, support for py2neo is on its way
+
+h3. Sites Debug Panel
+
+URL: "https://github.com/elvard/django-sites-toolbar":https://github.com/elvard/django-sites-toolbar
+Path: @sites_toolbar.panels.SitesDebugPanel@
+Description: Browse Sites registered in ``django.contrib.sites`` and switch between them. Useful to debug project when you use application which set SITE_ID dynamically, like "django-dynamicsites":https://bitbucket.org/uysrc/django-dynamicsites/src
