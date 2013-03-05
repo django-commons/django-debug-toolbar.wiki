@@ -45,3 +45,9 @@ h3. Haystack Debug Panel
 URL: "https://github.com/streeter/django-haystack-panel":https://github.com/streeter/django-haystack-panel
 Path: @haystack_panel.panel.HaystackDebugPanel@
 Description: See queries made by your "Haystack":http://haystacksearch.org/ backends.
+
+h3. Inspector Panel
+
+URL: "https://github.com/santiagobasulto/debug-inspector-panel":https://github.com/santiagobasulto/debug-inspector-panel
+Path: @inspector_panel.panels.inspector.InspectorPanel@
+Description: Inspector panel retrieves and displays information you specify using the @debug@ statement. Inspector panel also logs to the console by default, but may be instructed not to.
