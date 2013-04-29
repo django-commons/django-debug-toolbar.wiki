@@ -51,3 +51,9 @@ h3. Inspector Panel
 URL: "https://github.com/santiagobasulto/debug-inspector-panel":https://github.com/santiagobasulto/debug-inspector-panel
 Path: @inspector_panel.panels.inspector.InspectorPanel@
 Description: Inspector panel retrieves and displays information you specify using the @debug@ statement. Inspector panel also logs to the console by default, but may be instructed not to.
+
+h3. Template Timings Panel
+
+URL: "https://github.com/orf/django-debug-toolbar-template-timings":https://github.com/orf/django-debug-toolbar-template-timings
+Path: @template_timings_panel.panels.TemplateTimings.TemplateTimings@
+Description: Displays template rendering times for your Django application.
