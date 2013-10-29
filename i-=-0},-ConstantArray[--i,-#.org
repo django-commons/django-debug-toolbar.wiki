@@ -1,0 +1,40 @@
+i = 0}, ConstantArray[++i, #C<C<C<C<C<C<C<I<I<I<I<I<B<B<=head2 =head2 =head2 =head3 =head3 =head3 =head2 =head1 =head2 =head2 =head2 =head2 =head3 =head2 =head3 =head2 =head3 =head3 =head3 =head3 =head3 =head3 =head2 =head2 =head3 B<B<I<C<C<C<B<B<B<I<B<B<B<B<B<B<I<I<I<B<B<B<B<I<I<I<I<I<I<I<I<I<I<I<I<I<B<B<B<=head3 =head3 =head3 =head3 =head3 ----
+----
+----
+----
+----
+----
+----
+. . . . . . . . * * +++++___**__+++----
+----
+* * * ++___+*_*+____+++*****_* * . ----
+. ----
+. . #+BEGIN_QUOTE
+#+BEGIN_QUOTE
+1. 1. * * =====/////**/===/=====****** *** ** ** * ** ** * * * ** ** ***=====/===/**/////=====
+#+END_QUOTE
+
+#+END_QUOTE
+
+----
+
+----
+_*****+++____+*_*+___++
+----
+
+----
++++__**___+++++
+----
+i = 0}, ConstantArray[++i, #
+----
+
+----
+i = 0}, ConstantArray[++i, #
+----
+
+----
+i = 0}, ConstantArray[++i, #
+----
+i = 0}, ConstantArray[++i, #
+----
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
